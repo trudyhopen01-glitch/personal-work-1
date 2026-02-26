@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f1115;
+    color: #e4e6eb;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    background: #111827;
+    padding: 14px;
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid #2a2f3a;
+}
+
+nav a {
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background: #111827;
+    border-bottom: 1px solid #2a2f3a;
+}
+
+.hero-sub {
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+section {
+    margin: 22px;
+    padding: 22px;
+    background: #151922;
+    border-radius: 10px;
+    border: 1px solid #2a2f3a;
+}
+
+h2, h3 {
+    color: white;
+}
+
+p {
+    color: #cbd5f5;
+    line-height: 1.5;
+}
+
+ul, ol {
+    color: #9ca3af;
+}
+
+.profile-img {
+    width: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 15px auto;
+    border: 2px solid #2a2f3a;
+}
+
+.grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.skill-card, .project-card {
+    flex: 1;
+    min-width: 240px;
+    background: #1a1f2b;
+    border: 1px solid #2a2f3a;
+    border-radius: 8px;
+    padding: 16px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.skill-card:hover, .project-card:hover {
+    transform: translateY(-3px);
+    border-color: #3b82f6;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #2a2f3a;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #1a1f2b;
+    color: white;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+input, textarea, button {
+    background: #1a1f2b;
+    border: 1px solid #2a2f3a;
+    color: #e4e6eb;
+    padding: 9px;
+    border-radius: 4px;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:hover {
+    border-color: #3b82f6;
+}
